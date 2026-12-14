@@ -1,0 +1,27 @@
+.app {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.app--loaded {
+  opacity: 1;
+}
+
+.app--loaded main {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.footer {
+  background-color: var(--white);
+  padding: var(--space-xl) 0;
+  border-top: 1px solid rgba(224, 210, 191, 0.4);
+}
+
+.footer__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}

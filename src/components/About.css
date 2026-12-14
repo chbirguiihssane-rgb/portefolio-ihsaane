@@ -1,0 +1,215 @@
+.about {
+  padding: 100px 0;
+  background-color: var(--bg-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.about__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+/* --- Visual / Left Side --- */
+.about__visual {
+  position: relative;
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about__visual--visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.about__img-wrapper {
+  position: relative;
+  border-radius: var(--radius-2xl);
+  z-index: 2;
+  box-shadow: var(--shadow-xl);
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+.about__img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--radius-2xl);
+  display: block;
+}
+
+.about__img-backdrop {
+  position: absolute;
+  top: 20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--red);
+  border-radius: var(--radius-2xl);
+  z-index: -1;
+  opacity: 0.3;
+}
+
+.about__img-glass {
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  z-index: 3;
+}
+
+/* --- Content / Right Side --- */
+.about__content {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
+}
+
+.about__content--visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.about__title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: var(--text-dark);
+  margin-bottom: var(--space-xs);
+  letter-spacing: -0.02em;
+}
+
+.about__title-line {
+  width: 60px;
+  height: 3px;
+  background-color: var(--red);
+  margin-bottom: var(--space-lg);
+  border-radius: 2px;
+}
+
+.about__text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: var(--space-2xl);
+  text-align: justify;
+}
+
+/* --- Info Cards --- */
+.about__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.about__card {
+  background: var(--surface);
+  border: 1px solid rgba(224, 210, 191, 0.5);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  transition: all var(--transition-base);
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.about__content--visible .about__card {
+  animation: fadeUpIn 0.5s forwards ease-out;
+}
+
+.about__card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--red);
+  background: var(--white);
+}
+
+.about__card-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: rgba(198, 40, 40, 0.05);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--red);
+}
+
+.about__card:hover .about__card-icon {
+  background: var(--red);
+  color: var(--white);
+}
+
+.about__card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.about__card-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-light);
+  letter-spacing: 0.05em;
+}
+
+.about__card-desc {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  line-height: 1.4;
+}
+
+@keyframes fadeUpIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .about__container {
+    gap: var(--space-2xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 80px 0;
+  }
+  
+  .about__container {
+    grid-template-columns: 1fr;
+    gap: var(--space-3xl);
+  }
+
+  .about__img-wrapper {
+    max-width: 80%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .about__cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .about__img-wrapper {
+    max-width: 100%;
+  }
+}

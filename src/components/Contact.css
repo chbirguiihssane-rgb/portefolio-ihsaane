@@ -108,6 +108,16 @@
   color: #E1306C;
 }
 
+.contact__card-icon--linkedin {
+  background: rgba(10, 102, 194, 0.08);
+  color: #0A66C2;
+}
+
+.contact__card-icon--github {
+  background: rgba(36, 41, 47, 0.08);
+  color: #24292F;
+}
+
 .contact__card-icon--email {
   background: rgba(198, 40, 40, 0.08);
   color: var(--red);

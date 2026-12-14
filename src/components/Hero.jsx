@@ -72,12 +72,12 @@ function Hero() {
 
           <div className="hero__stats">
             <div className="hero__stat">
-              <span className="hero__stat-number">2+</span>
-              <span className="hero__stat-label">Années d'expérience</span>
+              <span className="hero__stat-number">1 mois</span>
+              <span className="hero__stat-label">Expérience en entreprise</span>
             </div>
             <div className="hero__stat-divider"></div>
             <div className="hero__stat">
-              <span className="hero__stat-number">15+</span>
+              <span className="hero__stat-number">5</span>
               <span className="hero__stat-label">Projets réalisés</span>
             </div>
             <div className="hero__stat-divider"></div>

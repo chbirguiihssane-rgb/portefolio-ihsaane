@@ -3,22 +3,34 @@ import './Experience.css';
 
 const experiences = [
   {
-    role: "Développeuse Full Stack",
-    company: "Freelance",
-    date: "2024 - Présent",
-    description: "Création d'applications web sur-mesure pour divers clients. Conception d'interfaces utilisateur modernes et développement de back-ends robustes avec Laravel et PHP."
+    role: "Licence en Développement Digital – Web & Mobile (Formation Week-end)",
+    company: "ISMAGI",
+    date: "2026 - Présent",
+    description: "Licence en Développement Digital Web et Mobile suivie les week-ends à ISMAGI, avec approfondissement du développement web et mobile (dont Flutter)."
   },
   {
-    role: "Stage Développeuse Web",
-    company: "Agence Digitale",
-    date: "2023",
-    description: "Participation au développement de sites vitrines et e-commerce. Intégration maquettes Figma en HTML/CSS/JS et création de composants React."
+    role: "Stage en Entreprise (1 mois)",
+    company: "WINOSOFT",
+    date: "2026",
+    description: "Stage pratique d'un mois en développement digital au sein de l'entreprise WINOSOFT, réalisé durant l'année de formation à CMC."
   },
   {
-    role: "Formation Développement Digital",
-    company: "OFPPT",
-    date: "2021 - 2023",
-    description: "Spécialisation Full Stack. Apprentissage approfondi de l'algorithmique, des bases de données (MySQL), et des frameworks front-end et back-end."
+    role: "Diplôme en Développement Digital – Option Full Stack",
+    company: "CMC",
+    date: "2024 - 2026",
+    description: "Formation en Développement Digital, option Full Stack à CMC. Apprentissage approfondi des bases de données (MySQL) et du développement front-end et back-end (React, Laravel, PHP, JavaScript)."
+  },
+  {
+    role: "Études Universitaires en Sciences (2 ans)",
+    company: "Faculté des Sciences de Rabat",
+    date: "2022 - 2024",
+    description: "Deux années d'études supérieures à la Faculté des Sciences de Rabat."
+  },
+  {
+    role: "Baccalauréat Sciences Physiques – Option Internationale",
+    company: "Baccalauréat",
+    date: "2022",
+    description: "Obtention du Baccalauréat en Sciences Physiques, option internationale."
   }
 ];
 
@@ -51,10 +63,10 @@ function Experience() {
     <section id="experience" className="experience" ref={sectionRef}>
       <div className="experience__container">
         <div className={`experience__header ${isVisible ? 'experience__header--visible' : ''}`}>
-          <h2 className="experience__title">Mon Expérience</h2>
+          <h2 className="experience__title">Mon Parcours</h2>
           <div className="experience__title-line"></div>
           <p className="experience__subtitle">
-            Mon parcours professionnel et ma formation dans le domaine du développement web.
+            Mon parcours académique et professionnel dans les sciences et le développement digital.
           </p>
         </div>
 

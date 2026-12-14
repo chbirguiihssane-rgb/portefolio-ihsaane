@@ -5,7 +5,7 @@ import aboutImage from '../assets/about.png';
 const infoCards = [
   {
     title: 'Formation',
-    desc: 'Développement Digital – Full Stack',
+    desc: 'Licence Web & Mobile – Formation Week-end (ISMAGI) • Diplôme Full Stack (CMC)',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
@@ -15,7 +15,7 @@ const infoCards = [
   },
   {
     title: 'Spécialité',
-    desc: 'Développement Web Front-end & Back-end',
+    desc: 'Développement Web & Mobile (Front-end & Back-end)',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <polyline points="16 18 22 12 16 6"/>
@@ -25,7 +25,7 @@ const infoCards = [
   },
   {
     title: 'Technologies principales',
-    desc: 'React • Laravel • PHP • MySQL',
+    desc: 'React • Flutter • Laravel • PHP • MySQL',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="12" cy="12" r="10"/>
@@ -88,7 +88,7 @@ function About() {
           <div className="about__title-line"></div>
           
           <p className="about__text">
-            Je suis une développeuse Full Stack passionnée par le développement web et la création de solutions digitales modernes. Formée en Développement Digital, option Full Stack, je possède des compétences en développement Front-end et Back-end. Je travaille principalement avec des technologies telles que React, Laravel, PHP, JavaScript et MySQL. J'aime concevoir des applications web modernes, fonctionnelles et adaptées aux besoins des utilisateurs. Curieuse et motivée, je continue à développer mes compétences et à découvrir de nouvelles technologies afin d'évoluer dans le domaine du développement web.
+            Je suis une développeuse Full Stack passionnée par le développement web et mobile et la création de solutions digitales modernes. Après un Baccalauréat Sciences Physiques Internationale (2022) et deux années à la Faculté des Sciences de Rabat, j'ai obtenu mon diplôme en Développement Digital, option Full Stack à CMC, complété par un stage d'un mois chez WINOSOFT. Aujourd'hui, je poursuis une Licence en Développement Digital Web et Mobile les week-ends à ISMAGI. Je travaille principalement avec des technologies telles que React, Flutter, Laravel, PHP, JavaScript et MySQL pour concevoir des applications modernes, fonctionnelles et adaptées aux besoins des utilisateurs.
           </p>
 
           <div className="about__cards">

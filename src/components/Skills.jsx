@@ -3,7 +3,7 @@ import './Skills.css';
 
 const skillCategories = [
   {
-    title: 'Front-end',
+    title: 'Front-end & Mobile',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
@@ -13,6 +13,7 @@ const skillCategories = [
     ),
     skills: [
       { name: 'React', level: 90 },
+      { name: 'Flutter', level: 75 },
       { name: 'JavaScript (ES6+)', level: 85 },
       { name: 'HTML5 & CSS3', level: 95 },
       { name: 'UI/UX Design', level: 80 }

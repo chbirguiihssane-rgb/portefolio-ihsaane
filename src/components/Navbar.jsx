@@ -6,7 +6,7 @@ const navLinks = [
   { id: 'about', label: 'À propos' },
   { id: 'skills', label: 'Compétences' },
   { id: 'projects', label: 'Projets' },
-  { id: 'experience', label: 'Expérience' },
+  { id: 'experience', label: 'Parcours' },
   { id: 'contact', label: 'Contact' },
 ]
 
